@@ -26,7 +26,7 @@
 (babіchkatytsyaty@gmail.com)
 
 4.
-![image](https://user-images.githubusercontent.com/120801771/225278239-235022b9-9b50-470e-accd-364464177372.png)
+![image](https://user-images.githubusercontent.com/120801771/225441410-39e225df-56b5-4b11-9e3b-ab7d35c34369.png)
 
 FAQ
 
