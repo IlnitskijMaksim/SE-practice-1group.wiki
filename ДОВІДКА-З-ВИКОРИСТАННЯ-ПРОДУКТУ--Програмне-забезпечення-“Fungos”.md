@@ -23,7 +23,8 @@
 
 За необхідності можете звернутися до розробників за номером телефону чи ел-почти.
 
-(babіchkatytsyaty@gmail.com)
+anurevakaterina@gmail.com / +380-68-812-10-97
+valeria.kawai65@gmail.com / +380-50-409-72-06
 
 4.
 ![image](https://user-images.githubusercontent.com/120801771/225441410-39e225df-56b5-4b11-9e3b-ab7d35c34369.png)
