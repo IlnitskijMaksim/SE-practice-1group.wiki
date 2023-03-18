@@ -1,1 +1,1 @@
-<p align="center">&copy; Fungos 2023</p>
+<p Copyright align="center">&copy; Fungos 2023</p>
